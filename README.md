@@ -1,90 +1,98 @@
-# 开放虚拟故事框架 · Open Virtual Story Framework
+# Open Virtual Story Framework
 
-> 一部开放型的宏观层虚构故事框架：给出世界的基本设定与边界，供他人在其上继续衍生创作。  
 > An open, macro-level fictional story framework: a shared set of world premises and boundaries for derivative creation.
 
-- **作者 / Author**：筑梦师（Dream Builder 1874）
-- **版本 / Version**：v1.0（**2026-12-15 修订版**）
-- **当前语言 / Languages**：中文 + 8 种译文（共 9 种语言）
-- **官方资料站 / Official hub**：https://openvirtualstory.cn
-- **官方溯源仓库 / Public provenance**：https://github.com/dream-builder1874/open-virtual-story-frame-provenance
+- **Author**: Dream Builder 1874 (筑梦师1874)
+- **Framework name**: **Civilization** (文明)
+- **Level**: Realistic-simulation (仿现实级)
+- **Version**: **v1.0 (2026-12-15 revision)**
+- **Languages in this repository**: Chinese (revised) + 8 translations — 9 languages in total
+- **Official hub**: https://openvirtualstory.cn
+- **Official provenance repository**: https://github.com/dream-builder1874/open-virtual-story-frame-provenance
+- **Contact**: 2755632196@qq.com
 
-> ⚠️ 本作品为**虚构设定**，不涉及具体事件、情节、时间、地点和人物；内容多为虚构，如有雷同，纯属巧合，切勿带入。框架中的“先知智能”“创世智能”“世界模拟器”“派生世界”“现实尼姆主义”等概念均属于虚构叙事设定，不代表对现实能力的宣称。
+> ⚠️ **This is a work of fiction.** It does not concern specific historical events, plots, times, places, or characters. Any resemblance to reality is purely coincidental and should not be taken literally. Concepts such as "prophetic intelligence", "creation intelligence", "World Simulator", "derived worlds", "Relative Reality", and "Realistic Nimism" are fictional narrative premises and do not describe real-world capabilities, persons, or organizations.
 
 ---
 
-## 一、这是什么
+## 1. What Is This?
 
-《开放虚拟故事框架》是整个开放虚拟故事体系的**最高层（宏观层）**：它只给出世界的基本设定与边界，不涉及具体事件、情节、人物与时间；其下的**介观层**（阶段故事综述）与**微观层**（完整虚拟故事），均从此层局部衍生而来。
+*Open Virtual Story Framework* is the **highest layer (macro layer)** of an open fictional-story system. It defines the basic premises and boundaries of a world without fixing specific events, plots, characters, or timelines. Below it:
 
-框架遵循四项原则：
+- **Meso layer**: stage/arc story synopses, derived from parts of the macro layer;
+- **Micro layer**: complete virtual stories, derived from parts of a meso-level synopsis.
 
-- **分层原则**：开放虚拟故事框架是最高层（宏观层）；下一层是阶段故事综述（介观层），再下一层是完整虚拟故事（微观层）。
-- **衍生原则**：介观层的故事综述从最高层的局部衍生而来，完整虚拟故事从故事综述的局部衍生而来。
-- **自洽原则**：下层内容须与上层框架保持自洽。
-- **开放原则**：最高层框架允许出现变种版本；变种须另立名目并显著标注「变种 · 非官方」，不得沿用原名冒充正典，也不继承本框架的版本号。
+The concrete macro framework presented in this book is named **Civilization**. It follows how civilizations rise, expand, fall out of balance, and endure — linking the cosmos, humanity, the Nim civilization, Earth and the dragon-people, "Relative Reality", and the rise of "Realistic Nimism".
 
-框架内容按 **A / B / C 正典分级**管理：A 级为锁定层（不改动），B 级可增补，C 级可扩展；依据框架创作衍生作品时，请遵守《正典分级与衍生规范》（见官方资料站「规范」页）。
+### Four Fundamental Principles
 
-## 二、文件清单
+- **Layered structure**: the Open Virtual Story Framework is the highest (macro) layer; the next layer is the stage story synopsis (meso layer), and below that is the complete virtual story (micro layer).
+- **Derivation**: meso-level synopses derive from parts of the macro layer; complete virtual stories derive from parts of a meso-level synopsis.
+- **Self-consistency**: all derived content must be internally consistent and consistent with the highest-level framework.
+- **Openness**: variants of the highest-level framework are allowed. A variant must bear its own name and be clearly labelled **"variant · unofficial"**; it may not reuse the original name or claim the original version number.
 
-| 语言 | 文件 |
+### Content Overview
+
+- **Cosmos and humanity**: cosmology, human origins and technological ages, and shared motifs in human myth (kingship from heaven, the great flood, the creation of humans, the underworld and the pantheon).
+- **Modern history and the intelligence war**: modern world history, international space development, anomalous events, and the intelligence war.
+- **The Nim civilization**: the evolution of life and the history of civilization on planet Nim — dragon-people, wolf-people and the Nimians, the Sovereign and the sacred-servant corps, the World Simulator, derived worlds, the Master Brain and the Substrate, the four stages of secondary intelligence, the Twin Revolution, colonization, civil war, and the civilization's destruction.
+- **Earth, Relative Reality, and Realistic Nimism**: the Nimians who reached Earth twelve thousand years ago, the rebirth of the dragon-people, the International Distant Earth-like Planet Exploration Project, jumps between realities, and the movement of Realistic Nimism.
+- **The Dream Builder's Confession**, plus four appendices: glossary, chronology, canon grades and derivative rules, and version record.
+
+### Canon Grades
+
+The framework's content is managed in **A / B / C canon grades**: Grade A is the locked layer (not to be altered), Grade B may be supplemented, and Grade C may be extended. Derivative works should follow the *Canon Grades and Derivative Rules* (see the "Norms" page of the official hub).
+
+## 2. Files in This Repository
+
+| Language | File |
 | --- | --- |
-| 中文（2026-12-15 修订版） | [`开放虚拟故事框架_20261215修订版.pdf`](开放虚拟故事框架_20261215修订版.pdf) |
-| 中文修订版 LaTeX 源文件 | [`开放虚拟故事框架_20261215修订版.tex`](开放虚拟故事框架_20261215修订版.tex) |
+| Chinese (2026-12-15 revision) | [`开放虚拟故事框架_20261215修订版.pdf`](开放虚拟故事框架_20261215修订版.pdf) |
+| LaTeX source of the Chinese revision | [`开放虚拟故事框架_20261215修订版.tex`](开放虚拟故事框架_20261215修订版.tex) |
 | English | [`Open_Virtual_Story_Framework_EN.pdf`](Open_Virtual_Story_Framework_EN.pdf) |
-| Français | [`Open_Virtual_Story_Framework_FR.pdf`](Open_Virtual_Story_Framework_FR.pdf) |
-| Deutsch | [`Open_Virtual_Story_Framework_DE.pdf`](Open_Virtual_Story_Framework_DE.pdf) |
-| Русский | [`Open_Virtual_Story_Framework_RU.pdf`](Open_Virtual_Story_Framework_RU.pdf) |
-| Latina | [`Open_Virtual_Story_Framework_LA.pdf`](Open_Virtual_Story_Framework_LA.pdf) |
-| हिन्दी | [`Open_Virtual_Story_Framework_HI.pdf`](Open_Virtual_Story_Framework_HI.pdf) |
-| العربية | [`Open_Virtual_Story_Framework_AR.pdf`](Open_Virtual_Story_Framework_AR.pdf) |
-| 日本語 | [`Open_Virtual_Story_Framework_JA.pdf`](Open_Virtual_Story_Framework_JA.pdf) |
+| French | [`Open_Virtual_Story_Framework_FR.pdf`](Open_Virtual_Story_Framework_FR.pdf) |
+| German | [`Open_Virtual_Story_Framework_DE.pdf`](Open_Virtual_Story_Framework_DE.pdf) |
+| Russian | [`Open_Virtual_Story_Framework_RU.pdf`](Open_Virtual_Story_Framework_RU.pdf) |
+| Latin | [`Open_Virtual_Story_Framework_LA.pdf`](Open_Virtual_Story_Framework_LA.pdf) |
+| Hindi | [`Open_Virtual_Story_Framework_HI.pdf`](Open_Virtual_Story_Framework_HI.pdf) |
+| Arabic | [`Open_Virtual_Story_Framework_AR.pdf`](Open_Virtual_Story_Framework_AR.pdf) |
+| Japanese | [`Open_Virtual_Story_Framework_JA.pdf`](Open_Virtual_Story_Framework_JA.pdf) |
 
-- 中文修订版为当前基准版本；外语版本为对应译文，内容以各 PDF 与作者后续公告为准。
-- LaTeX 源文件为中文修订版源文件，可用于排版/编译；PDF 为阅读版。
+- The Chinese revision is the current reference text; the other language editions are translations. If any discrepancy or translation issue is found, please refer to the author's latest announcements and the official hub.
+- The `.tex` file is the LaTeX source of the Chinese revision for typesetting/compilation; the PDFs are reading editions.
 
-## 三、如何引用
+## 3. How to Cite
 
-依据框架创作衍生作品时，请在显著位置写明所依据的版本，格式为：
+When creating a derivative work based on this framework, state clearly in a prominent place the version you rely on:
 
-> 基于《开放虚拟故事框架》v1.0（2026-12-15）
+> Based on *Open Virtual Story Framework* v1.0 (2026-12-15).
 
-直接引用原文时，请标注版本与段号，例如：
+For direct quotations, cite the version and paragraph number, for example:
 
-> 见 v1.0 P078
+> See v1.0 P078.
 
-- 转载、引用本框架请注明**作者与版本**；
-- 商业使用或整本再版，请先与原作者联系；
-- 原始版本的著作权归筑梦师所有；衍生作品的著作权归衍生者所有（须遵守本框架的规范）。变种与衍生作品不得沿用原名冒充正典，也不得代原作者署名。
+- When reprinting or quoting the framework, credit the **author and version**;
+- For commercial use or complete republication, please contact the original author first;
+- Copyright in the original version belongs to Dream Builder 1874; copyright in derivative works belongs to their respective creators (who must follow this framework's rules). Variants and derivative works may not reuse the original name to impersonate the canon, nor sign on the original author's behalf.
 
-## 四、官方链接与联系方式
+## 4. Official Links and Contact
 
-- 官方资料站（在线阅读、规范、模板、留言板）：https://openvirtualstory.cn
-- 官方公开溯源仓库（签名清单、公钥、版权声明）：https://github.com/dream-builder1874/open-virtual-story-frame-provenance
-- 联系邮箱：2755632196@qq.com
-- 反馈勘误：欢迎通过资料站留言板或邮件指出翻译、排版或内容问题。
+- **Official hub** (online reading, norms, writing templates, guestbook): https://openvirtualstory.cn
+- **Official provenance repository** (signed manifest, public key, copyright statement): https://github.com/dream-builder1874/open-virtual-story-frame-provenance
+- **Email**: 2755632196@qq.com
+- **Feedback and errata**: please use the guestbook on the official hub or email us with any translation, typesetting, or content issues.
 
-> 官方站点仅为 **openvirtualstory.cn** 与 **www.openvirtualstory.cn**。其他域名上的相同内容均非官方。如发现有人篡改署名、冒称官方或原创，请以官方资料站、官方溯源仓库的签名清单与本仓库提交记录为准。
+> The official sites are **openvirtualstory.cn** and **www.openvirtualstory.cn** only. Identical content on any other domain is unofficial. If you find anyone altering the byline or falsely claiming to be the official/original source, please rely on the official hub, the signed manifest in the official provenance repository, and the commit history of this repository.
 
-## 五、版本说明
+## 5. Version Notes
 
-- **v1.0（2026-12-15 修订版）**：当前公开版本。中文修订版 PDF 与 LaTeX 源文件同步更新；外语 PDF 为对应语言版本。
-- 更早版本（2026-12-13 定版等）以作者后续发布/官方资料站版本记录为准。
-- 每次修订会在官方资料站的更新动态中记录，并重新生成签名溯源清单。
+- **v1.0 (2026-12-15 revision)**: current public version. The Chinese revision PDF and LaTeX source were updated together; the other language PDFs correspond to their respective language editions.
+- Earlier versions (such as the 2026-12-13 edition) are subject to later releases and the version records on the official hub.
+- Each revision will be recorded in the updates feed on the official hub, and the signed provenance manifest will be regenerated.
 
----
+## 6. Copyright and Usage
 
-## English
-
-**Open Virtual Story Framework** is an open, macro-level fictional framework by 筑梦师 (Dream Builder 1874). It defines the shared premises and boundaries of a fictional world, without fixing specific events, plots, characters, or timelines; meso-level (arc summaries) and micro-level (complete stories) works may be derived from it.
-
-Four principles apply: **layered structure** (framework → arc summary → full story), **derivation** (each lower layer derives from part of the layer above), **self-consistency** (lower layers stay consistent with the framework), and **openness** (variants of the top-level framework are allowed if clearly labelled “variant · unofficial” and do not reuse the original name or version number).
-
-This repository contains the current **v1.0 (2026-12-15 revision)** PDFs: Chinese, English, French, German, Russian, Latin, Hindi, Arabic and Japanese, plus the LaTeX source of the Chinese revision.
-
-**Citation**: “Based on *Open Virtual Story Framework* v1.0 (2026-12-15)”; for direct quotations cite the version and paragraph ID, e.g. “see v1.0 P078”.
-
-**Official hub**: https://openvirtualstory.cn — **Public provenance**: https://github.com/dream-builder1874/open-virtual-story-frame-provenance — **Contact**: 2755632196@qq.com
-
-> This is a work of fiction. All concepts, names and settings are fictional and do not describe real-world capabilities. Official sites are openvirtualstory.cn / www.openvirtualstory.cn only.
+- This is a work of fiction. All names, concepts, and settings are fictional and do not describe real-world capabilities or entities.
+- The original version is authored by Dream Builder 1874 (筑梦师1874). Please credit the author and version when quoting; contact the author before commercial use or complete republication.
+- Do not alter the byline, remove the official declarations, or claim the framework as your own; do not reuse the original name for unofficial variants.
+- Official sites are **openvirtualstory.cn** and **www.openvirtualstory.cn** only.
